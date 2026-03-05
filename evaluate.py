@@ -9,8 +9,6 @@ import sys
 from pathlib import Path
 from collections import defaultdict
 
-import numpy as np
-
 VALID_LABELS = {"yes", "no", "maybe"}
 
 SYSTEM_PROMPT = (
