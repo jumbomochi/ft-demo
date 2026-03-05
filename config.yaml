@@ -1,0 +1,28 @@
+# LoRA fine-tuning config for mlx-lm
+# Run via: python train.py
+
+model: "mlx-community/Meta-Llama-3-8B-Instruct-4bit"
+train: true
+data: "data"
+
+# LoRA hyperparameters
+lora_layers: 8
+lora_rank: 8
+lora_alpha: 16
+
+# Training hyperparameters
+batch_size: 4
+iters: 600
+learning_rate: 1e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 50
+
+# Evaluation and checkpointing
+val_batches: 25
+steps_per_eval: 100
+steps_per_report: 10
+save_every: 200
+
+# Output
+adapter_path: "adapters"
