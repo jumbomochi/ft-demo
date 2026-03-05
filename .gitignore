@@ -1,0 +1,20 @@
+# Model weights and large binaries
+adapters/*.safetensors
+adapters/*.bin
+*.mlx
+
+# HuggingFace cache
+~/.cache/huggingface/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Data (regenerate with prepare.py)
+data/train.jsonl
+data/valid.jsonl
+data/test.jsonl
