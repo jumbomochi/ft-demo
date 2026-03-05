@@ -1,0 +1,20 @@
+{
+  "zero_shot": {
+    "overall_accuracy": 0.12,
+    "correct": 12,
+    "total": 100,
+    "per_class": {
+      "unknown": 0.0,
+      "yes": 0.8888888888888888,
+      "no": 0.8
+    }
+  },
+  "fine_tuned": {
+    "overall_accuracy": 0.0,
+    "correct": 0,
+    "total": 100,
+    "per_class": {
+      "unknown": 0.0
+    }
+  }
+}
