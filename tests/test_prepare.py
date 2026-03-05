@@ -39,7 +39,7 @@ def test_truncate_context_under_limit():
     from data.prepare import truncate_context
     long_contexts = ["word " * 500] * 20  # 10000 words total
     result = truncate_context(long_contexts, max_tokens=1500)
-    assert len(result.split()) <= 1600
+    assert len(result.split()) <= 1154
 
 def test_split_sizes():
     from data.prepare import make_splits

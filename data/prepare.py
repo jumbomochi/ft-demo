@@ -25,6 +25,7 @@ def format_prompt(example: dict) -> str:
     context_text = truncate_context(example["context"]["contexts"])
     question = example["question"]
     answer = example["final_decision"]
+    assert answer in {"yes", "no", "maybe"}, f"Unexpected label: {answer!r}"
 
     return (
         f"<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n"
