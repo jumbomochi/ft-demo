@@ -32,7 +32,7 @@ def main():
     print("-" * 60)
 
     cmd = [
-        sys.executable, "-m", "mlx_lm.lora",
+        sys.executable, "-m", "mlx_lm", "lora",
         "--config", "config.yaml",
     ]
     result = subprocess.run(cmd)
